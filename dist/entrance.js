@@ -68,7 +68,7 @@
   // Scroll-triggered reveals
   const targets = Array.from(
     document.querySelectorAll(
-      '.ticker,.section-head,.feature,.studio-grid>div,.faq h2,.faq details,.download>div,.download>.button,footer'
+      '.ticker,.section-head,.feature,.studio-grid>div,.about-head,.about-copy p,.faq h2,.faq details,.download>div,.download>.button,footer'
     )
   );
   const pending = new Map();
